@@ -1,5 +1,11 @@
 # Structures de données / Langage C
 
+# Quelques liens 
+
+* D. Ritchie, The Development of the C Language, ACM SIGPLAN Notices, Volume 28, n° 3, March 1993, pp. 201-208
+* [Quick and Dirty Guide to C](https://courses.cs.washington.edu/courses/cse351/14sp/sections/1/Cheatsheet-c.pdf)
+* [Pointer Cheat Sheet](https://c-for-dummies.com/caio/pointer-cheatsheet.php)
+
 ## Travaux Pratiques
 
 * TP 1 : prise en main

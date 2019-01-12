@@ -1,5 +1,3 @@
-<img src="https://github.com/truillet/ups/blob/master/m2ihm/Divers/logo_m2ihm.svg" width=150>
-
 # Interaction vocale
 
 ## Cours

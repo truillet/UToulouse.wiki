@@ -5,7 +5,7 @@ Vous trouverez ici les notes de cours des :
 
 * L1 informatique, UE FabNum
 * [L2 CUPGE](https://github.com/truillet/ups/wiki/L2-CUPGE)
-* M1 CSA (international) 
+* [M1 CSA](https://github.com/truillet/ups/wiki/M1-CSA) (international) 
 * M2 IHM
 * M2 ISSD
 

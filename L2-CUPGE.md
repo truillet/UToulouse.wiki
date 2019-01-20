@@ -10,7 +10,7 @@
 ## Travaux Pratiques
 [Eléments sur le déroulement du semestre](https://github.com/truillet/ups/blob/master/l2cupge/TP/infos_L2CUPGE.pdf)
 
-* **TP 1** : [prise en main](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP1_Prise_en_main.pdf) [solution](https://github.com/truillet/ups/blob/master/l2cupge/TP/solutions/sum.c)
+* **TP 1** : [prise en main](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP1_Prise_en_main.pdf) et [solution](https://github.com/truillet/ups/blob/master/l2cupge/TP/solutions/sum.c)
 * **TP 2** : [utilisation de structure simple](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP2_Structure_Simple.pdf)
 * TP 3 & 4 : exploration de labyrinthes
 * TP 5 : compilation séparée

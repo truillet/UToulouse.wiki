@@ -3,7 +3,8 @@
 ## Cours
 
 ## Travaux Dirigés
-* [Business Intelligence](https://github.com/truillet/ups/blob/master/m2issd/td/TP1_BUSINT.pdf)
+* **TP1** : [Business Intelligence](https://github.com/truillet/ups/blob/master/m2issd/td/TP1_BUSINT.pdf)
+* **TP2** : Cryptographie
 
 ## Quelques liens
 * [';--have i been pwned?](https://haveibeenpwned.com)

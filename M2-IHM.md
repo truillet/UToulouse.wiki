@@ -1,10 +1,18 @@
 # Interaction vocale
 
 ## Cours
-* Interaction vocale en entrée et sortie
+* [Interaction vocale en entrée et sortie](https://github.com/truillet/ups/blob/master/m2ihm/Cours/I_V(IO)_Master_2_6.pdf)
 
 ## Travaux Pratiques
-* **TP** Interaction vocale
-* Outils : [sra5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/sra5.zip), [ppilot5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ppilot5.zip)
+* **TP** [Interaction vocale](https://github.com/truillet/ups/blob/master/m2ihm/TP/TP1_interaction_vocale_1.9.pdf)
+* **Outils** : [sra5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/sra5.zip), [ppilot5](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/ppilot5.zip)
 
 _Exemple de code Processing permettant l'affichage de la reconnaissance vocale et envoi vers la synthèse_ : [code](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/vocal_ivy.zip)
+
+## Liens
+* [Spécification grXML](https://www.w3.org/TR/speech-grammar)
+* [Microsoft Speech Platform](https://docs.microsoft.com/en-us/previous-versions/office/developer/speech-technologies/hh361572(v%3doffice.14))
+* [MaryTTS](http://mary.dfki.de)
+* [speech recognition for Java/Processing](http://florianschulz.info/stt/)
+* [Python speech recognition](https://pypi.org/project/SpeechRecognition/)
+

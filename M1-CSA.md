@@ -6,6 +6,8 @@
 
 ## Practicals
 * **TD1**: [BUSINT](https://github.com/truillet/ups/blob/master/m1csa/Practicals/TD1_BUSINT_m1EN%20.pdf)
+
+* **TP 1**: [Secret Codes and network](https://github.com/truillet/ups/blob/master/m1csa/Practicals/TP1_Python1_m1EN.pdf)
 ### Links/Tools
 * [';--have i been pwned?](https://haveibeenpwned.com)
 * [A quick and dirty PCAP parser that helps you identify who your applications are sending sensitive data to without encryption](https://github.com/danielmiessler/Caparser)

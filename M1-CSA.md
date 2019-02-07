@@ -3,6 +3,7 @@
 ## Lectures
 * [Introduction to security](https://github.com/truillet/ups/blob/master/m1csa/Lectures/Introduction_to_security.pdf)
 * [OSINT - Open Source Intelligence](https://github.com/truillet/ups/blob/master/m1csa/Lectures/OSINT_Reconnaissance.pdf)
+* Scanning
 
 ## Practicals
 * **TD1**: [BUSINT](https://github.com/truillet/ups/blob/master/m1csa/Practicals/TD1_BUSINT_m1EN%20.pdf)

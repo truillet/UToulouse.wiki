@@ -9,7 +9,7 @@
 * **TD1**: [BUSINT](https://github.com/truillet/ups/blob/master/m1csa/Practicals/TD1_BUSINT_m1EN%20.pdf)
 
 * **TP1**: [Secret Codes and network](https://github.com/truillet/ups/blob/master/m1csa/Practicals/TP1_Python1_m1EN.pdf)
-* **TP2**: [Hacks in python and scapy framework](https://github.com/truillet/ups/blob/master/m1csa/Practicals/TP2_scapy_m1EN%20.pdf)
+* **TP2**: [Hacks in python and scapy framework](https://github.com/truillet/ups/blob/master/m1csa/Practicals/TP2_scapy_m1EN.pdf)
 
 ### Links/Tools
 * [';--have i been pwned?](https://haveibeenpwned.com)

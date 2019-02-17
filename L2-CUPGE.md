@@ -21,4 +21,4 @@
 
 ## Contrôles continus, Projet & examen
 * **CC1** : [Complexes](https://github.com/truillet/ups/blob/master/l2cupge/CC/CC1_Structures_2019.pdf) (solution [ici](https://github.com/truillet/ups/blob/master/l2cupge/CC/Complexe.zip))
-* **Projet** : On en a Gros (sur le compte) !
+* **Projet** : [On en a Gros (sur le compte) !](https://github.com/truillet/ups/blob/master/l2cupge/CC/Projet_Info_2019.pdf)

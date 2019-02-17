@@ -15,9 +15,10 @@
 * **TP 3 & 4** : [exploration de labyrinthes](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP3-4_Exploration.pdf)
 * **TP 5** : [compilation séparée](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP5_Compilation_Separee.pdf)
 * **TP 6 & 7** : [Graphes - partie 1](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP6-7_Graphes1.pdf)
-* **TP 8 & 9** : Graphes - partie 2
+* **TP 8 & 9** : [Graphes - partie 2](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP8-9_Graphes2.pdf)
 * **TP bonus 1** : arduino 
 * **TP bonus 2** : JNI - articuler java et langage C
 
 ## Contrôles continus, Projet & examen
 * **CC1** : [Complexes](https://github.com/truillet/ups/blob/master/l2cupge/CC/CC1_Structures_2019.pdf) (solution [ici](https://github.com/truillet/ups/blob/master/l2cupge/CC/Complexe.zip))
+* **Projet** : On en a Gros (sur le compte) !

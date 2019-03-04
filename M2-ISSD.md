@@ -3,6 +3,10 @@
 ## Cours
 * [Introduction Générale](https://github.com/truillet/ups/blob/master/m2issd/cours/Introduction_Generale.pdf)
 * [Réseaux informatiques](https://github.com/truillet/ups/blob/master/m2issd/cours/Reseaux_Informatiques.pdf)
+* Introduction à Python et scapy
+* [1 - Reconnaissance (OSINT)](https://github.com/truillet/ups/blob/master/m2issd/cours/OSINT_Reconnaissance.pdf)
+* 2 - Scanning
+* 3 - Gaining, Maintaining access & covering tracks
 
 ## Travaux Dirigés
 * **TP1** : [Business Intelligence](https://github.com/truillet/ups/blob/master/m2issd/td/TP1_BUSINT.pdf)

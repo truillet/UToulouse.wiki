@@ -17,7 +17,7 @@
 * **TP 6 & 7** : [Graphes - partie 1](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP6-7_Graphes1.pdf) et [début de solution](https://github.com/truillet/ups/blob/master/l2cupge/TP/solutions/Graphes_LC.zip)
 * **TP 8 & 9** : [Graphes - partie 2](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP8-9_Graphes2.pdf)
 * **TP bonus 1** : [arduino](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP10_Arduino.pdf) 
-* **TP bonus 2** : JNI - articuler java et langage C
+* **TP bonus 2** : [JNI - articuler java et langage C](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP11_JNI_C.pdf)
 
 ## Contrôles continus, Projet & examen
 * **CC1** : [Complexes](https://github.com/truillet/ups/blob/master/l2cupge/CC/CC1_Structures_2019.pdf) (solution [ici](https://github.com/truillet/ups/blob/master/l2cupge/CC/Complexe.zip))

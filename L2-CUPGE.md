@@ -19,7 +19,13 @@
 * **TP bonus 1** : [arduino](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP10_Arduino.pdf) 
 * **TP bonus 2** : [JNI - articuler java et langage C](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP11_JNI_C.pdf)
 
+**Nota** : installer Oracle Java (ajout du repository et téléchargement des paquets)
+> sudo add-apt-repository ppa:webupd8team/java
+
+> sudo apt-get install oracle-java8-installer
+
 ## Contrôles continus, Projet & examen
 * **CC1** : [Complexes](https://github.com/truillet/ups/blob/master/l2cupge/CC/CC1_Structures_2019.pdf) (solution [ici](https://github.com/truillet/ups/blob/master/l2cupge/CC/Complexe.zip))
-* **CC2** : à venir le 25/03
+* **CC2** : à venir le 25/03/2019
 * **Projet** : [On en a Gros (sur le compte) !](https://github.com/truillet/ups/blob/master/l2cupge/CC/Projet_Info_2019.pdf)
+* **Examen sur table** : à venir le 29/04/2019 (Examen 2018)

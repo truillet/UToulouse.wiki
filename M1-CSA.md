@@ -23,4 +23,5 @@
 * [';--have i been pwned?](https://haveibeenpwned.com)
 * [A quick and dirty PCAP parser that helps you identify who your applications are sending sensitive data to without encryption](https://github.com/danielmiessler/Caparser)
 * [Mimikatz](http://blog.gentilkiwi.com/mimikatz)
-* [scapy](https://scapy.net/)
+* [Phozen](https://www.phrozen.io)
+* [scapy Framework](https://scapy.net)

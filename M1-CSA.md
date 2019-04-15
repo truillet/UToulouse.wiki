@@ -5,7 +5,7 @@
 * [OSINT - Open Source Intelligence](https://github.com/truillet/ups/blob/master/m1csa/Lectures/OSINT_Reconnaissance.pdf)
 * [Scanning](https://github.com/truillet/ups/blob/master/m1csa/Lectures/scanning.pdf)
 * [Gaining access, possible ways](https://github.com/truillet/ups/blob/master/m1csa/Lectures/Gaining%20Access.pdf)
-
+* [Cryptool](https://github.com/truillet/ups/blob/master/m1csa/Lectures/Cryptool.pdf)
 
 ## Practicals
 * **TD1**: [BUSINT](https://github.com/truillet/ups/blob/master/m1csa/Practicals/TD1_BUSINT_m1EN%20.pdf)

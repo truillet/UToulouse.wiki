@@ -1,7 +1,7 @@
 # Interaction vocale
 
 ## Cours
-* [Interaction vocale en entrée et sortie](https://github.com/truillet/ups/blob/master/m2ihm/Cours/I_V(IO)_Master_2_6.pdf)
+* [Interaction vocale en entrée et sortie](https://github.com/truillet/ups/blob/master/m2ihm/Cours/I_V(IO)_Master_2_7.pdf)
 
 ## Travaux Pratiques
 * **TP** [Interaction vocale](https://github.com/truillet/ups/blob/master/m2ihm/TP/TP1_interaction_vocale_1.9.pdf)

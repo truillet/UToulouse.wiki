@@ -6,6 +6,7 @@
 * [Quick and Dirty Guide to C](https://courses.cs.washington.edu/courses/cse351/14sp/sections/1/Cheatsheet-c.pdf)
 * [Pointer Cheat Sheet](https://c-for-dummies.com/caio/pointer-cheatsheet.php)
 
+* [Installer le sous-sytème ubuntu sous windows 10](https://korben.info/installer-shell-bash-linux-windows-10.html)
 
 ## Travaux Pratiques
 [Eléments sur le déroulement du semestre](https://github.com/truillet/ups/blob/master/l2cupge/TP/infos_L2CUPGE.pdf)

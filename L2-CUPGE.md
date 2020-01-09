@@ -20,9 +20,10 @@
 * **TP bonus 2** : [JNI - articuler java et langage C](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP11_JNI_C.pdf)
 
 **Nota** : installer Oracle Java (ajout du repository et téléchargement des paquets)
-> sudo add-apt-repository ppa:webupd8team/java
-
-> sudo apt-get install oracle-java8-installer
+~~~~
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt-get install oracle-java8-installer
+~~~~
 
 ## Contrôles continus, Projet & examen
 * **CC1** : [Complexes](https://github.com/truillet/ups/blob/master/l2cupge/CC/CC1_Structures_2019.pdf) (solution [ici](https://github.com/truillet/ups/blob/master/l2cupge/CC/Complexe.zip))

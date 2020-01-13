@@ -5,7 +5,7 @@
 * D. Ritchie, [The Development of the C Language](https://heim.ifi.uio.no/inf2270/programmer/historien-om-C.pdf), ACM SIGPLAN Notices, Volume 28, n° 3, March 1993, pp. 201-208
 * [Quick and Dirty Guide to C](https://courses.cs.washington.edu/courses/cse351/14sp/sections/1/Cheatsheet-c.pdf)
 * [Pointer Cheat Sheet](https://c-for-dummies.com/caio/pointer-cheatsheet.php)
-* [Installer le sous-sytème ubuntu sous windows 10](https://www.pcastuces.com/pratique/astuces/5178.htm)
+* [Installer le sous-sytème ubuntu sous windows 10](https://www.zebulon.fr/astuces/divers/executer-linux-sous-windows-10.html)
 
 ## Travaux Pratiques
 [Eléments sur le déroulement du semestre](https://github.com/truillet/ups/blob/master/l2cupge/TP/infos_L2CUPGE.pdf)

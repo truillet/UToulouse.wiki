@@ -1,5 +1,8 @@
 # UE FabNum
 
+## Outils 
+* [Se connecter au réseau wifi eduroam](https://cat.eduroam.org)
+
 ## Processing.org
 * [support de présentation Processing](https://github.com/truillet/ups/blob/master/l1info/supports/processing.pdf)
 * les exemples de base

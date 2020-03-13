@@ -19,10 +19,9 @@
 * **TP bonus 1** : [arduino](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP10_Arduino.pdf) 
 * **TP bonus 2** : [JNI - articuler java et langage C](https://github.com/truillet/ups/blob/master/l2cupge/TP/TP11_JNI_C.pdf)
 
-**Nota** : installer Oracle Java (ajout du repository et téléchargement des paquets)
+**Nota** : installer Java OpenJDK (téléchargement des paquets)
 ~~~~
-sudo add-apt-repository ppa:webupd8team/java
-sudo apt-get install oracle-java8-installer
+sudo apt install openjdk-8-jdk-headless
 ~~~~
 
 ## Contrôles continus, Projet & examen

@@ -13,6 +13,18 @@
 * **TP3** : [Python et le framework scapy](https://github.com/truillet/ups/blob/master/m2issd/td/TP3_Python_Scapy.pdf)
 
 ## Quelques liens
+### outils
 * [';--have i been pwned?](https://haveibeenpwned.com)
 * [A quick and dirty PCAP parser that helps you identify who your applications are sending sensitive data to without encryption](https://github.com/danielmiessler/Caparser)
+* [p0f - passive OS fingerprinting](https://lcamtuf.coredump.cx/p0f3) (part of [Kali distribution](https://tools.kali.org/information-gathering/p0f))
+* [John The Ripper](https://www.openwall.com/john)
+* [Google Dorks](https://www.exploit-db.com/google-hacking-database)
 * [Mimikatz](http://blog.gentilkiwi.com/mimikatz)
+* [some PoC ...](https://samy.pl)
+
+### Alertes, menaces et avis de sécurité
+* [CERT-FR](https://www.cert.ssi.gouv.fr)
+
+### PenTest
+* [Metasploit](https://www.metasploit.com)
+* [Kali Linux](https://www.kali.org)

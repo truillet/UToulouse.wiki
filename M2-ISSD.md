@@ -10,6 +10,7 @@
 ## Travaux Dirigés
 * **TP1** : [Business Intelligence](https://github.com/truillet/ups/blob/master/m2issd/td/TP1_BUSINT.pdf)
 * **TP2** : [Cryptographie](https://github.com/truillet/ups/blob/master/m2issd/td/TP2_Cryptographie.1.7.pdf)
+   * stéganographie : une article sur [medium.com](https://medium.com/@z3roTrust/the-threat-of-digital-steganography-cloaked-malware-to-u-s-critical-infrastructure-systems-f0a8eb81a9e8)
 * **TP3** : [Python et le framework scapy](https://github.com/truillet/ups/blob/master/m2issd/td/TP3_Python_Scapy.pdf)
 
 ## Quelques liens

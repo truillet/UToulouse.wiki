@@ -13,7 +13,7 @@
 * **TP2** : [Cryptographie](https://github.com/truillet/ups/blob/master/m2issd/td/TP2_Cryptographie.1.7.pdf)
    * stéganographie : un article sur [medium.com](https://medium.com/@z3roTrust/the-threat-of-digital-steganography-cloaked-malware-to-u-s-critical-infrastructure-systems-f0a8eb81a9e8)
 * **TP3** : [Python et le framework scapy](https://github.com/truillet/ups/blob/master/m2issd/td/TP3_Python_Scapy.pdf)
-   * articles de GNU Linux Mag : (partie 1)[https://www.gnulinuxmag.com/scapy-le-couteau-suisse-python-pour-le-reseau-partie-1-2/] et (partie 2)[https://www.gnulinuxmag.com/scapy-le-couteau-suisse-python-pour-le-reseau-partie-2-2/]
+   * articles de GNU Linux Mag : [partie 1](https://www.gnulinuxmag.com/scapy-le-couteau-suisse-python-pour-le-reseau-partie-1-2/) et [partie 2](https://www.gnulinuxmag.com/scapy-le-couteau-suisse-python-pour-le-reseau-partie-2-2/)
 
 ## Quelques liens
 ### outils

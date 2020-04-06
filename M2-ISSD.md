@@ -9,8 +9,9 @@
 
 ## Travaux Dirigés
 * **TP1** : [Business Intelligence](https://github.com/truillet/ups/blob/master/m2issd/td/TP1_BUSINT.pdf)
+   * [Google Dorks](https://www.exploit-db.com/google-hacking-database)
 * **TP2** : [Cryptographie](https://github.com/truillet/ups/blob/master/m2issd/td/TP2_Cryptographie.1.7.pdf)
-   * stéganographie : une article sur [medium.com](https://medium.com/@z3roTrust/the-threat-of-digital-steganography-cloaked-malware-to-u-s-critical-infrastructure-systems-f0a8eb81a9e8)
+   * stéganographie : un article sur [medium.com](https://medium.com/@z3roTrust/the-threat-of-digital-steganography-cloaked-malware-to-u-s-critical-infrastructure-systems-f0a8eb81a9e8)
 * **TP3** : [Python et le framework scapy](https://github.com/truillet/ups/blob/master/m2issd/td/TP3_Python_Scapy.pdf)
 
 ## Quelques liens
@@ -19,7 +20,6 @@
 * [A quick and dirty PCAP parser that helps you identify who your applications are sending sensitive data to without encryption](https://github.com/danielmiessler/Caparser)
 * [p0f - passive OS fingerprinting](https://lcamtuf.coredump.cx/p0f3) (part of [Kali distribution](https://tools.kali.org/information-gathering/p0f))
 * [John The Ripper](https://www.openwall.com/john)
-* [Google Dorks](https://www.exploit-db.com/google-hacking-database)
 * [Mimikatz](http://blog.gentilkiwi.com/mimikatz)
 * [some PoC ...](https://samy.pl)
 

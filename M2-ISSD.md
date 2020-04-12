@@ -30,3 +30,7 @@
 ### PenTest
 * [Metasploit](https://www.metasploit.com)
 * [Kali Linux](https://www.kali.org)
+
+### Cryptographie
+* [Cryptool](https://www.cryptool.org/en)
+* [CryptoHack](https://cryptohack.org] : une plateforme pour l'apprentissage de la cryptographie

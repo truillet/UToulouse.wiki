@@ -30,6 +30,7 @@
 ### PenTest
 * [Metasploit](https://www.metasploit.com)
 * [Kali Linux](https://www.kali.org)
+* [Jok3r](https://hakin9.org/jok3r-v3-beta-2-network-and-web-pentest-automation-framework/) : Network and Web Pentest Automation Framework
 
 ### Cryptographie
 * [Cryptool](https://www.cryptool.org/en)

@@ -12,6 +12,7 @@ _Exemple de code Processing permettant la reconnaissance vocale avec Google Chro
 
 _Exemple de code Processing permettant l'affichage de la reconnaissance vocale et envoi vers la synthèse_ : **[vocal_ivy](https://github.com/truillet/upssitech/blob/master/SRI/3A/IHM/TP/Code/vocal_ivy.zip)**
 
+_Exemple de grammaire grXML_ : **[grammar.grxml](https://github.com/truillet/ups/blob/master/m2ihm/TP/grammar.grxml)**
 
 ## Liens
 * [Spécification grXML](https://www.w3.org/TR/speech-grammar)

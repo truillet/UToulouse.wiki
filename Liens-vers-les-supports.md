@@ -3,8 +3,8 @@
 # Notes de Cours/TD/TP
 Vous trouverez ici les notes de cours des :
 
-* [L1 informatique, UE FabNum](https://github.com/truillet/ups/wiki/L1-informatique)
-* [L2 CUPGE](https://github.com/truillet/ups/wiki/L2-CUPGE)
+* [L1 informatique, UE FabNum](https://github.com/truillet/ups/blob/master/l1info)
+* [L2 CUPGE](https://github.com/truillet/ups/tree/master/l2cupge)
 * [M1 CSA](https://github.com/truillet/ups/wiki/M1-CSA) (international) 
 * [M2 IHM](https://github.com/truillet/ups/wiki/M2-IHM)
 * [M2 ISSD](https://github.com/truillet/ups/blob/master/m2issd/README.md)

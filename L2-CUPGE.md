@@ -1,1 +1,0 @@
-__[Lien vers les document L2 CUPGE](https://github.com/truillet/ups/blob/master/l2cupge/README.md)__

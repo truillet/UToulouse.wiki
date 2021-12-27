@@ -1,1 +1,1 @@
-<img src="https://github.com/truillet/ups/blob/master/Logo_UT3.jpg" width=150/> -- septembre 2018 - février 2021
+<img src="https://github.com/truillet/ups/blob/master/Logo_UT3.jpg" width=150/> -- septembre 2018 - décembre 2021
